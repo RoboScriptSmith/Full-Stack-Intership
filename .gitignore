@@ -1,0 +1,9 @@
+node_modules/
+.env
+.env.*
+!.env.example
+*.log
+npm-debug.log*
+capstone-issue-tracker/data/tasks.runtime.json
+.DS_Store
+Thumbs.db
