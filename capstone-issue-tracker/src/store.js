@@ -46,6 +46,33 @@ class TaskStore {
     return task;
   }
 
+  list({ status = "", priority = "", q = "" } = {}) {
+    const tasks = this._readAll();
+    const s = String(status).trim().toLowerCase();
+    const p = String(priority).trim().toLowerCase();
+    const query = String(q).trim().toLowerCase();
+    return tasks.filter((task) => {
+      if (s && task.status !== s) return false;
+      if (p && task.priority !== p) return false;
+      if (query) {
+        const haystack = `${task.title} ${task.description} ${task.assignee}`.toLowerCase();
+        if (!haystack.includes(query)) return false;
+      }
+      return true;
+    });
+  }
+
+  getStats() {
+    const tasks = this._readAll();
+    const byStatus = { open: 0, in_progress: 0, done: 0 };
+    const byPriority = { low: 0, medium: 0, high: 0 };
+    for (const task of tasks) {
+      if (byStatus[task.status] !== undefined) byStatus[task.status] += 1;
+      if (byPriority[task.priority] !== undefined) byPriority[task.priority] += 1;
+    }
+    return { total: tasks.length, byStatus, byPriority };
+  }
+
   getById(id) {
     return this._readAll().find((t) => t.id === id) || null;
   }
