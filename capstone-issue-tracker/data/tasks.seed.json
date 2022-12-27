@@ -1,0 +1,42 @@
+[
+  {
+    "id": "seed-101",
+    "title": "Build Express REST endpoints for tasks",
+    "description": "Implement GET, POST, PATCH, and DELETE handlers with status codes.",
+    "priority": "high",
+    "status": "done",
+    "assignee": "Aditya",
+    "createdAt": "2022-12-26T10:00:00.000Z",
+    "updatedAt": "2022-12-28T15:30:00.000Z"
+  },
+  {
+    "id": "seed-102",
+    "title": "Add Socket.IO room notifications lab",
+    "description": "Verify namespace isolation and broadcast events in Module 11.",
+    "priority": "medium",
+    "status": "done",
+    "assignee": "Aditya",
+    "createdAt": "2022-12-29T11:15:00.000Z",
+    "updatedAt": "2022-12-30T14:00:00.000Z"
+  },
+  {
+    "id": "seed-103",
+    "title": "Connect frontend filter bar to /api/tasks",
+    "description": "Filter board cards by status, priority, and keyword search.",
+    "priority": "high",
+    "status": "in_progress",
+    "assignee": "Aditya",
+    "createdAt": "2023-01-05T09:45:00.000Z",
+    "updatedAt": "2023-01-06T16:10:00.000Z"
+  },
+  {
+    "id": "seed-104",
+    "title": "Finalize internship documentation & unit tests",
+    "description": "Run node --test checks across all modules and capstone API.",
+    "priority": "medium",
+    "status": "open",
+    "assignee": "Aditya",
+    "createdAt": "2023-01-09T12:00:00.000Z",
+    "updatedAt": "2023-01-09T12:00:00.000Z"
+  }
+]
