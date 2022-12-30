@@ -26,7 +26,7 @@ function readJsonBody(req) {
     req.on("data", (chunk) => {
       raw += chunk;
       if (raw.length > 1e6) {
-        reject(new Error("Payload too large"));
+        reject(new Error("Request payload exceeds 1MB limit."));
       }
     });
     req.on("end", () => {
