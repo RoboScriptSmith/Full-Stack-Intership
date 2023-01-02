@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Internship Issue &amp; Sprint Tracker</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container">
+      <h1>Internship Issue &amp; Sprint Tracker</h1>
+      <p class="subtitle">Full-Stack Node.js + REST API + Responsive Vanilla JS Dashboard</p>
+    </div>
+  </header>
+
+  <main class="container layout">
+    <section class="card">
+      <h2>Sprint Summary</h2>
+      <div class="stats-grid" id="stats-grid">
+        <div class="stat"><span id="stat-total">0</span><small>Total</small></div>
+        <div class="stat"><span id="stat-open">0</span><small>Open</small></div>
+        <div class="stat"><span id="stat-progress">0</span><small>In Progress</small></div>
+        <div class="stat"><span id="stat-done">0</span><small>Done</small></div>
+      </div>
+
+      <h2>Create Task</h2>
+      <form id="task-form" class="task-form">
+        <label>Title <input type="text" id="title" required minlength="3" placeholder="e.g. Build Socket.IO room client" /></label>
+        <label>Description <textarea id="description" rows="2" placeholder="Optional implementation notes"></textarea></label>
+        <div class="row">
+          <label>Priority
+            <select id="priority">
+              <option value="low">Low</option>
+              <option value="medium" selected>Medium</option>
+              <option value="high">High</option>
+            </select>
+          </label>
+          <label>Assignee <input type="text" id="assignee" value="Aditya" /></label>
+        </div>
+        <button type="submit" class="btn-primary">Add Task</button>
+        <p id="form-error" class="error-banner" hidden></p>
+      </form>
+    </section>
+
+    <section class="card">
+      <div class="toolbar">
+        <h2>Task Board</h2>
+        <div class="filters">
+          <input type="search" id="search-input" placeholder="Search title or assignee..." />
+          <select id="filter-status">
+            <option value="">All Statuses</option>
+            <option value="open">Open</option>
+            <option value="in_progress">In Progress</option>
+            <option value="done">Done</option>
+          </select>
+        </div>
+      </div>
+      <div id="task-list" class="task-list"></div>
+    </section>
+  </main>
+  <script src="/app.js"></script>
+</body>
+</html>
