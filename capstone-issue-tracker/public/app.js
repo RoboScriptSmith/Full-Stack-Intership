@@ -98,7 +98,7 @@ formEl.addEventListener("submit", async (e) => {
   });
   const data = await res.json();
   if (!res.ok) {
-    showError(data.error || "Unable to create task.");
+    showError(data.error || "Could not save task. Check fields and try again.");
     return;
   }
   formEl.reset();
