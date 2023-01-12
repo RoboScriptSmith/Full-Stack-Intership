@@ -5,7 +5,7 @@
   "scripts": {
     "start:capstone": "node capstone-issue-tracker/src/server.js",
     "test": "node --test tests/*.test.js capstone-issue-tracker/tests/*.test.js",
-    "test:modules": "node --test tests/*.test.js"
+    "test:capstone": "node --test capstone-issue-tracker/tests/*.test.js"
   },
   "dependencies": {
     "express": "^4.19.2",
