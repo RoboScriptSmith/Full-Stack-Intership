@@ -29,3 +29,6 @@ npm test
 # Start the Full-Stack Capstone Dashboard (http://localhost:3030)
 npm run start:capstone
 ```
+
+---
+Release Version: `1.0.0`
